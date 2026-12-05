@@ -1,0 +1,3 @@
+# Technical Overview
+
+The project is dependency-free vanilla JavaScript. A requestAnimationFrame loop updates simulation state and draws the scene to a fixed logical 960×560 canvas. CSS scales the canvas responsively. Game state is held in small objects for player, mirror, gate, shoals and particle wakes. Collision checks use circle-distance tests. No server, API key, build tool or database is required.
