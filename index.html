@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><meta name="description" content="Isotope Sextant — an atmospheric two-level alignment horror game.">
+<title>ISOTOPE SEXTANT // Containment Log</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines"></div>
+<header class="topbar"><a class="brand" href="./">◈ ISOTOPE <span>SEXTANT</span></a><div class="topmeta"><span class="live-dot"></span> CONTAINMENT SYSTEM <b>ONLINE</b></div></header>
+<main>
+<section id="intro" class="intro panel">
+<div class="eyebrow">CYCLOTRON FACILITY // INCIDENT 0743</div><h1>THE SEA HAS<br><em>NO HORIZON.</em></h1>
+<p class="lead">The containment rings are drifting. Align the horizon mirrors, chart a safe lane through moving shoals, and do not let the particle trails catch you.</p>
+<div class="brief-grid"><div><small>MISSION</small><strong>HALF-LIFE SEXTANT</strong></div><div><small>THREAT</small><strong>DECAYING PARTICLES</strong></div><div><small>SECTORS</small><strong>02 SEALED LEVELS</strong></div></div>
+<div class="intro-actions"><button id="startBtn" class="primary">INITIALIZE RIG <span>↗</span></button><button id="howBtn" class="ghost">FIELD NOTES</button></div>
+<div id="fieldNotes" class="field-notes hidden">Move with <b>WASD / ARROW KEYS</b>. Aim the sextant with your <b>MOUSE</b> or <b>Q / E</b>. Hold <b>SPACE</b> for a dash; both cells drain. Align the mirror with the beacon, then reach the exit gate. Avoid shoals and particle wakes.</div>
+</section>
+<section id="game" class="game-shell hidden">
+<div class="hud"><div><small>SECTOR</small><strong id="levelName">01 // TRAINING RING</strong></div><div class="objective"><small>OBJECTIVE</small><strong id="objective">ALIGN THE HORIZON MIRROR</strong></div><div class="batteries"><div class="battery"><small>DRIVE CELL</small><div class="meter"><i id="driveFill"></i></div></div><div class="battery"><small>FOCUS CELL</small><div class="meter"><i id="focusFill"></i></div></div></div></div>
+<div class="canvas-wrap"><canvas id="world" width="960" height="560" aria-label="Isotope Sextant game field"></canvas><div id="overlay" class="overlay hidden"></div></div>
+<div class="game-foot"><span id="status">SIGNAL ACQUIRED // CALIBRATE THE SEXTANT</span><span>WASD MOVE · MOUSE/QE AIM · SPACE DASH · ESC PAUSE</span></div>
+<div class="mobile-controls"><button data-key="up">▲</button><div><button data-key="left">◀</button><button data-key="down">▼</button><button data-key="right">▶</button></div><button id="mobileDash">DASH</button></div>
+</section>
+</main>
+<footer>DEEP ORBITAL RESEARCH DIVISION <span>·</span> FILE G0743 <span>·</span> DO NOT TRUST THE COMPASS</footer>
+<script src="game.js"></script>
+</body></html>
